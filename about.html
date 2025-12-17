@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Football Agency Sierra Leone</title>
+     <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f8f9fa; color: #333; }
+    header { background: #003087; color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 2rem; font-weight: bold; }
+    .nav-links { display: flex; gap: 2rem; }
+    .nav-links a { color: white; text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: #00ff85; }
+    .profile-icon { width: 40px; height: 40px; border-radius: 50%; background: #ccc; }
+    .mobile-btn { display: none; font-size: 1.8rem; cursor: pointer; }
+    .mobile-nav { display: none; background: #003087; padding: 1rem; position: absolute; top: 100%; left: 0; width: 100%; }
+    .mobile-nav a { display: block; padding: 0.5rem 0; color: white; }
+    .hero-slider { position: relative; text-align: center; }
+    .slider-img { width: 100%; max-height: 500px; object-fit: cover; }
+    .arrows { position: absolute; top: 50%; width: 100%; display: flex; justify-content: space-between; transform: translateY(-50%); font-size: 3rem; color: white; padding: 0 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0; }
+    .card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); padding: 2rem; text-align: center; }
+    .btn { background: #00ff85; color: #003087; padding: 0.8rem 1.8rem; border: none; border-radius: 8px; font-weight: bold; margin: 0.5rem; cursor: pointer; }
+    .btn:hover { background: #00cc66; }
+    .sponsors-slider img { max-width: 400px; margin: 2rem auto; display: block; }
+    footer { background: #003087; color: white; text-align: center; padding: 2rem 0; margin-top: 4rem; }
+    @media (max-width: 768px) {
+      .nav-links, .profile-icon { display: none; }
+      .mobile-btn { display: block; }
+      .mobile-nav.active { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">FASierraLeone</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="players.html">Players</a>
+          <a href="matches.html">Matches</a>
+          <a href="about.html">About</a>
+          <a href="socials.html">Socials</a>
+        </div>
+        <img src="https://via.placeholder.com/40/cccccc/000000?text=👤" alt="Profile" class="profile-icon">
+        <div class="mobile-btn" onclick="document.querySelector('.mobile-nav').classList.toggle('active')">☰</div>
+      </nav>
+      <div class="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="players.html">Players</a>
+        <a href="matches.html">Matches</a>
+        <a href="about.html">About</a>
+        <a href="socials.html">Socials</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container" style="padding: 6rem 0; text-align: center; line-height: 1.8;">
+    <h1>About Us</h1>
+    <p style="font-size: 1.2rem; max-width: 800px; margin: 2rem auto;">
+      Football Agency Sierra Leone is the first and only professional football agency in Sierra Leone dedicated to managing and selling local players to international clubs.
+    </p>
+    <h2>Our History</h2>
+    <p>We have been promoting Sierra Leonean talent globally, helping players secure contracts and opportunities abroad.</p>
+    
+    <h2>Our Vision</h2>
+    <p>To place Sierra Leonean players on the world stage and elevate football in our nation.</p>
+    
+    <h2>Our Mission</h2>
+    <p>Provide professional management, scouting, and career development for the best local talent.</p>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
